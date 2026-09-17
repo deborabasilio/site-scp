@@ -7,25 +7,42 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <form onsubmit="validar(event)">
-            <h2 class="cabecalho">Esqueci a Senha</h2>
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Digite seu email" required>
 
-            <label for="senha">Nova Senha</label>
-            <input type="password" id="senha" placeholder="Digite sua senha" required>
+    <div class="auth-screen">
 
-            <label for="NovaSenha">Confirmar nova Senha</label>
-            <input type="password" id="NovaSenha" placeholder="Confirme sua senha" required>
+        <div class="auth-brand">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="5" y="10.5" width="14" height="9" rx="2"></rect>
+                <path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"></path>
+            </svg>
+            <h1>Recuperar acesso</h1>
+            <p>Defina uma nova senha para voltar a acessar o sistema.</p>
+        </div>
 
-            <button type="submit" id="botao">Validar</button>
-            <a class="botao" href="index.html">Voltar para login</a>
-            <p id="resultado"></p>
-        </form>
+        <div class="auth-form-wrap">
+            <form onsubmit="validar(event)">
+                <h2>Esqueci a senha</h2>
+                <p class="auth-sub">Informe seu email e a nova senha.</p>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Digite seu email" required>
+
+                <label for="senha">Nova senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+                <label for="NovaSenha">Confirmar nova senha</label>
+                <input type="password" id="NovaSenha" placeholder="Confirme sua senha" required>
+
+                <button type="submit" id="botao">Validar</button>
+                <a href="index.html" class="link-inline">Voltar para login</a>
+                <p id="resultado"></p>
+            </form>
+        </div>
+
     </div>
+
     <script>
-        
+
         let senha = document.getElementById("senha");
         let NovaSenha = document.getElementById("NovaSenha");
         let resultado = document.getElementById("resultado");

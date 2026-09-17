@@ -10,26 +10,39 @@
 
 <body>
 
-    <div class="container">
+    <div class="auth-screen">
 
-        <form>
-            <h2 class="cabecalho">Login</h2>
+        <div class="auth-brand">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="7.5" height="7.5" rx="1.5"></rect>
+                <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"></rect>
+                <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"></rect>
+                <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"></rect>
+            </svg>
+            <h1>Sistema ERP</h1>
+            <p>Gestão centralizada de categorias, clientes, produtos e usuários em um único lugar.</p>
+        </div>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Digite seu email" required>
+        <div class="auth-form-wrap">
+            <form>
+                <h2>Entrar</h2>
+                <p class="auth-sub">Acesse com suas credenciais para continuar.</p>
 
-            <label for="senha">Senha</label>
-            <input type="password" id="senha" placeholder="Digite sua senha" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Digite seu email" required>
 
-            <a href="menu.html">
-                <button type="button" id="Entrar">Entrar</button>
-            </a>
-            <button type="reset" id="Cancelar">Cancelar</button>
-            <a href="esqueci-senha.html">
-                <button type="button" id="Esqueci">Esqueci minha senha</button>
-            </a>
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" required>
 
-        </form>
+                <a href="menu.html">
+                    <button type="button" id="Entrar">Entrar</button>
+                </a>
+                <button type="reset" id="Cancelar">Cancelar</button>
+
+                <a href="esqueci-senha.html" class="link-inline">Esqueci minha senha</a>
+            </form>
+        </div>
+
     </div>
 
 </body>

@@ -3,31 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu</title>
+    <title>Painel</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <form>
-           
-            <h2 class="cabecalho">Cadastros</h2>
-           
-            <div class="botoes">  
-                <a href="categorias.html">Categoria</a>
-                <a href="clientes.html">Clientes</a>
-                <a href="produtos.html">Produtos</a>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="3" y="3" width="7.5" height="7.5" rx="1.5"></rect>
+                    <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"></rect>
+                    <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"></rect>
+                    <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"></rect>
+                </svg>
+                <span class="brand-text">Sistema ERP</span>
             </div>
-           
-            <h2 class="cabecalho">Manutenção</h2>
-           
-            <div class="botoes">
-                <a href="usuarios.html">Usuários</a>
+
+            <nav class="sidebar-nav">
+                <a href="menu.html" class="nav-item active">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 11.5 12 4l8 7.5"></path>
+                        <path d="M6 10v9h12v-9"></path>
+                        <path d="M10 19v-5h4v5"></path>
+                    </svg>
+                    <span class="label">Início</span>
+                </a>
+
+                <div class="nav-group-title">Cadastros</div>
+                <a href="categorias.html" class="nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3h6a2 2 0 0 1 2 2v6a2 2 0 0 1-.6 1.4l-8 8a2 2 0 0 1-2.8 0l-6-6a2 2 0 0 1 0-2.8l8-8A2 2 0 0 1 12 3Z"></path>
+                        <circle cx="15.5" cy="7.5" r="1.1"></circle>
+                    </svg>
+                    <span class="label">Categorias</span>
+                </a>
+                <a href="clientes.html" class="nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="8" r="3"></circle>
+                        <path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path>
+                        <circle cx="17" cy="9" r="2.3"></circle>
+                        <path d="M15.6 13a5 5 0 0 1 5.9 5"></path>
+                    </svg>
+                    <span class="label">Clientes</span>
+                </a>
+                <a href="produtos.html" class="nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"></path>
+                        <path d="M3.5 7.5 12 12l8.5-4.5"></path>
+                        <path d="M12 12v9"></path>
+                    </svg>
+                    <span class="label">Produtos</span>
+                </a>
+
+                <div class="nav-group-title">Manutenção</div>
+                <a href="usuarios.html" class="nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="8" r="3.1"></circle>
+                        <path d="M3 20a6 6 0 0 1 12 0"></path>
+                        <circle cx="18.5" cy="15.5" r="2"></circle>
+                        <path d="M18.5 12.7v1M18.5 17.3v1M20.9 14.2l-.87.5M16.97 16.3l-.87.5M20.9 16.8l-.87-.5M16.97 14.7l-.87-.5"></path>
+                    </svg>
+                    <span class="label">Usuários</span>
+                </a>
+            </nav>
+
+            <a href="index.html" class="sidebar-logout">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"></path>
+                    <path d="M14 8l4 4-4 4"></path>
+                    <path d="M18 12H9"></path>
+                </svg>
+                <span class="label">Sair</span>
+            </a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <div class="topbar-title">
+                    <h1>Painel</h1>
+                    <p>Início</p>
+                </div>
+                <span class="topbar-tag">Protótipo</span>
+            </header>
+
+            <div class="page-body">
+
+                <div class="dash-welcome">
+                    <h2>Bem-vindo</h2>
+                    <p>Escolha um módulo abaixo ou use o menu lateral para navegar.</p>
+                </div>
+
+                <div class="dash-section">
+                    <p class="dash-section-title">Cadastros</p>
+                    <div class="dash-grid">
+                        <a class="dash-card" href="categorias.html">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3h6a2 2 0 0 1 2 2v6a2 2 0 0 1-.6 1.4l-8 8a2 2 0 0 1-2.8 0l-6-6a2 2 0 0 1 0-2.8l8-8A2 2 0 0 1 12 3Z"></path>
+                                <circle cx="15.5" cy="7.5" r="1.1"></circle>
+                            </svg>
+                            <span>Categoria</span>
+                        </a>
+                        <a class="dash-card" href="clientes.html">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="9" cy="8" r="3"></circle>
+                                <path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path>
+                                <circle cx="17" cy="9" r="2.3"></circle>
+                                <path d="M15.6 13a5 5 0 0 1 5.9 5"></path>
+                            </svg>
+                            <span>Clientes</span>
+                        </a>
+                        <a class="dash-card" href="produtos.html">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"></path>
+                                <path d="M3.5 7.5 12 12l8.5-4.5"></path>
+                                <path d="M12 12v9"></path>
+                            </svg>
+                            <span>Produtos</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dash-section">
+                    <p class="dash-section-title">Manutenção</p>
+                    <div class="dash-grid">
+                        <a class="dash-card" href="usuarios.html">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="9" cy="8" r="3.1"></circle>
+                                <path d="M3 20a6 6 0 0 1 12 0"></path>
+                                <circle cx="18.5" cy="15.5" r="2"></circle>
+                                <path d="M18.5 12.7v1M18.5 17.3v1M20.9 14.2l-.87.5M16.97 16.3l-.87.5M20.9 16.8l-.87-.5M16.97 14.7l-.87-.5"></path>
+                            </svg>
+                            <span>Usuários</span>
+                        </a>
+                    </div>
+                </div>
+
             </div>
-           
-            <a class="botao" href="index.html">Sair</a>
-        </form>
+
+            <footer>Versão 1.0</footer>
+        </div>
+
     </div>
 
-    <footer>Versão 1.0</footer>
 </body>
 </html>
