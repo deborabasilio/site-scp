@@ -28,10 +28,3 @@ Como não há banco de dados, cada formulário usa um pequeno script no próprio
 ## Como visualizar
 
 Basta abrir o arquivo `index.html` em qualquer navegador. Como as páginas se ligam por links relativos (`href="menu.html"`, por exemplo), é importante manter todos os arquivos na mesma pasta.
-
-## Próximos passos (sugestão)
-
-Para deixar de ser um protótipo e virar um sistema funcional, os próximos passos seriam:
-- Conectar os formulários a um banco de dados real (ex: Supabase, Firebase, MySQL);
-- Guardar e validar usuário/senha de verdade no login;
-- Impedir o acesso às telas internas sem login (autenticação).
